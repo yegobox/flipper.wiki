@@ -11,21 +11,20 @@ Below is a summary of the top-level plan items.
 Legend of annotations:
 
 Mark	Description
-🏃	work in progress
-✋	blocked task
-💪	stretch goal for this iteration
-🔴	missing issue reference
-🔵	more investigation required to remove uncertainty
-⚫	under discussion within the team
-Accessibility
- Keyboard shortcuts to set start and end selection #95894 @isidorn
- 🏃 Accessibility issues, see query @isidorn
- Community call #97519 @sana-ajani @isidorn
-Workbench
- 🏃 Use encrypted keychain for account management #95475 @RMacfarlane
+* 🏃	work in progress
+* ✋	blocked task
+* 💪	stretch goal for this iteration
+* 🔴	missing issue reference
+* 🔵	more investigation required to remove uncertainty
+* ⚫	under discussion within the team
+# Accessibility
+ Keyboard shortcuts can not sometimes search
+>  🏃 Accessibility issues,
+
+ > 🏃 Use encrypted keychain for account management #95475 @RMacfarlane
  Polish auth provider UX: soft-login, managing trusted extensions #96367 @RMacfarlane
- 💪 Adopt GH account for issues reporter #95165 @RMacfarlane
- 🏃 Stabilize setting item from stock and other items that are not in stock "custom item"
+ > 💪 Adopt GH account for issues reporter #95165 @RMacfarlane
+ > 🏃 Stabilize setting item from stock and other items that are not in stock "custom item"
  🏃 Stabilize the auto-update and starting the rollout
  🏃 Finalize Local Database support with couchbase
  💪 Kick-off for custom views with WebView contents #83911 @mjbvz
