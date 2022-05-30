@@ -55,7 +55,6 @@ Copy, defined by receipt label CS or CR, refers to a copy or reprint of a genera
 
 Following is an example of receipt type COPY and transaction type REFUND (CR): 
 
-
 Training(TS)
 Training, defined by the receipt label “TS” or “TR”, refers to a printout purely for practice purposes on Electronic Billing Machine and shall be produced only when it is in training mode. The printed information looks similar to the NORMAL receipt information excluding digital signatures and follows the instructions of this guideline.
 
@@ -91,6 +90,7 @@ sales total divided according to means of payment for sales (NS) and refund (NR)
 all discounts;
 other registrations that have reduced the day's sales and their amount; 
 number of incomplete sales. 
+
 2. Certified Invoicing System shall have facility to generate detailed Z daily report at the end of each day during which financial transactions were conducted and certified receipts generated. This report will be regarded as a business and accounting record.
 Daily Z report produced by CIS represents a summary of all registrations suitable for account of a day's sale and shall at least contain information on: 
 trade name and tax identification number;
@@ -113,6 +113,7 @@ sales total divided according to means of payment for sales (NS) and refund (NR)
 all discounts;
 other registrations that have reduced the day's sales and their amount;
 number of incomplete sales.
+
 3. When no report or only one of the above mentioned reports has been generated, the next report shall contain all the data for the entire period (from the time of the previous Z daily report to the time of the new report).
 QR code
 Qr code is made by invoice_date(ddmmyyyy)#time(hhmmss)#sdc number#sdc_receipt_number#internal_data#receipt_signature
