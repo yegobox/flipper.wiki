@@ -3,7 +3,7 @@ Flipper needs to auto print the receipt, this way it can be compatible with the 
 ![WhatsApp Image 2022-06-08 at 4 02 13 AM](https://user-images.githubusercontent.com/8529700/172892484-3c5b7311-ac5f-40e5-8515-f4389d28e93a.jpeg)
 For this consideration we want the user to auto print, this has more use case 
 
-# Feature specification
+# Feature Implementation
 
 Add files from a flutter to the same directory
 add files from flutter to the same directory
