@@ -8,7 +8,7 @@ As a user, I want to know how much money was started in a drawer and distinguish
 
 # Implementation
 At the start of the application, the logic checks, if there is the day that was the drawer, is still open, if there is then it will proceed as it will assume we are still on the same day where a drawer has opened no need to open the drawer and put cash in again.
-if there is no open drawer then it shall go to the page of opening the drawer and put some cash in and flag the drawer as open.
+if there is no open drawer then it shall go to the page of opening the drawer and put some cash in and flag the drawer as open. because we don't have a cashier feature, for now we will put an ID of the business in cashierId
 ```dart
 class Drawer {
   late int id = Isar.autoIncrement;
