@@ -4,14 +4,12 @@ Flipper needs to auto print the receipt, this way it can be compatible with the 
 For this consideration we want the user to auto print, this has more use case 
 
 # Feature Implementation
-
-Add files from a flutter to the same directory
-add files from flutter to the same directory
-on new file being added then print it from java, the file should be imagined as the java will be able to
-print bitmap file which can be png
-this our app will be in the background forever listing for the file to print.
-in version 2, we can add these codes in the same flutter and add them as a package
-this way the same directory can be listened to so easily and it will increase efficient
-this will be more practical and easier so we don't have to write the code for the plugin
-which can use platform channel for communication which can be slow sometimes,
-plus we don't know for sure if sending back and forth the files from dart code to java can be easy.
+We will have two applications one running in flutter and that is where the receipt's image is generated.
+The generated receipt's image shall be placed in a common directory suggested being a flipper Directory.
+the second app which shall be built into java shall listen on this directory for change i.e new created file event.
+on this event shall proceed and print the image to the printer.
+N.B: it is possible for this app to access the same directory since it will be running on the same device.
+### Why two Apps?
+We have two apps to avoid cost of implementing flutter plugin to access the printing module which is written in java
+and plus, we don't know if we could achieve speed by using platform channel to communicate from flutter back to java
+and this could be time consuming and more likely to be error prone.
