@@ -1,4 +1,4 @@
-Overview
+# Overview
 The Rwanda Revenue Authority was established under Law No 15/97 of 8 November 1997 as a quasi-autonomous body charged with the task of assessing, collecting, and accounting for tax, customs, and other specified revenues. This is achieved through effective administration and enforcement of the laws relating to those revenues. In addition, it is mandated to collect non-tax revenues.
 The Authority is also responsible for providing advice to the Government on tax policy matters relating to revenue collections. It performs other duties in relation to tax administration, as may be directed from time to time by the Cabinet.
 The Authority was established as part of the reform program by the Government of Rwanda designed to restore and strengthen the main economic institutions of the country. Additionally, the Government wanted to improve its resource mobilization capacity while providing the public with better quality and courteous services. In a bid to mobilize more resources the Authority is therefore required to assist taxpayers in understanding and meeting their tax obligations thus raising their compliance.
@@ -6,7 +6,7 @@ The Authority was established as part of the reform program by the Government of
 THE EXEMPTIONS REGIME
 https://www.rra.gov.rw/typo3conf/ext/complete/Resources/Public/download/pdf/THE_EXEMPTIONS_REGIME.pdf 
 
-About EBM
+# About EBM
 
 Rwanda Revenue Authority released requirements for Electronic Billing Machines (EBM) in 2013. The stipulations on the requirements imposed on EBM state that a Certified Invoicing System (Cash Register/POS device or any other business machine used to issue invoices) must be connected to a Sales Data Controller. As of 2018, RRA seeks to introduce the usage of Virtual Sales Data Controllers (VSDC) capable of handling a richer dataset than the traditional SDC required. This guideline includes specific requirements concerning the Certified Invoicing System to be used together with a Virtual Sales Data Controller.
 
@@ -15,7 +15,7 @@ Each variant added should be saved to the item as can’t save a stock of an ite
 Each stock saved should be saved to the stock master each branch has its ID eg: “00”
 On each sale complete when EBM is enabled will print EBM supported EBM but when it is not enabled will print the default receipt.
 
-Success factor
+## Success factor
 
 By implementing an electronic receipt a user should be able to validate the given receipt with the given URL address https://ebm.rra.gov.rw/backoffice/Verificator by that we can be sure 
 
