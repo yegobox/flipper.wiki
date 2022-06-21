@@ -1,2 +1,2 @@
-The flipper Roadmap 2022
+# The flipper Roadmap 2022
 As 2022 is coming to an end, the flipper is being stabilized on android and desktop at the same time, the EBM support is being worked out and about getting certified, and the next focus is having multiple branches working and getting a stable design done. while doing so, we will make sure the feature added has a direct connection to the revenue generation side of a flipper.
