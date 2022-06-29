@@ -10,8 +10,8 @@ A branch/location may have more than one users that can log in to this branch
 ```dart
 
 @Collection()
-class Tenant {
-  Tenant(
+class ITenant {
+  ITenant(
       {this.id = 0,
       required this.name,
       required this.phoneNumber,
