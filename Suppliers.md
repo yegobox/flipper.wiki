@@ -1,4 +1,4 @@
-# Suppliers Feature
+# Supplier Feature
 
 ***
 
@@ -18,3 +18,22 @@ the additional button that shows to toggle<available for supply>
 If a product is available for supply then it will add supplier ID in it when created,
 All product that has a supplier ID that is not null then are available for everyone in the app 
 i.e you can request to be supplied with the product.
+
+***
+Models
+
+```dart
+@Collection()
+class Product {
+... 
+String? supplierId; 
+....
+}
+
+@Collection()
+class Setting {
+...
+late bool isASupplier;
+...
+}
+```
