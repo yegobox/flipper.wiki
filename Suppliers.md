@@ -1,8 +1,8 @@
-# Suppliers functionalities
+# Suppliers Feature
 
 ***
 
-The ability for someone to enable supplier mode in settings
+The ability for someone to enable supplier mode in settings anyone can be a supplier and retailer
 A supplier sees an additional tab that a normal retailer does not see
 
 ***
