@@ -24,3 +24,9 @@ This will be a super app for business and end-users
 import 'package:flipper_routing/app.locator.dart';
 import 'package:stacked/stacked.dart'; 
 ```
+> And in your code do this
+```dart
+final _routerService = locator<RouterService>();
+_routerService.clearStackAndShow(FlipperAppRoute());
+```
+> You can do the same with dialogs and bottomsheets
