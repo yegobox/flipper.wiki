@@ -10,5 +10,4 @@ This will be a super app for business and end-users
 
 # Routing of the app
 -  Check ./packages/flipper_routing see attached screenshot
-
-<img width="959" alt="Screenshot 2023-05-12 104047" src="https://github.com/yegobox/flipper/assets/8529700/17408010-53b5-4171-bb77-bcbb1a4980fb">
+<img width="960" alt="Screenshot 2023-05-12 104450" src="https://github.com/yegobox/flipper/assets/8529700/39546a61-d047-4d8f-8299-2dd4ddf0a7a9">
