@@ -9,4 +9,6 @@ This will be a super app for business and end-users
 - we use an open-source folder for external dependable packages
 
 # Routing of the app
--  Check ./packages/flipper_routing packages
+-  Check ./packages/flipper_routing see attached screenshot
+
+<img width="959" alt="Screenshot 2023-05-12 104047" src="https://github.com/yegobox/flipper/assets/8529700/17408010-53b5-4171-bb77-bcbb1a4980fb">
