@@ -25,8 +25,43 @@ You can also follow the recording [here](https://www.loom.com/share/f4d2cb6cc584
     ```
 2. Copy files — YEGOBOX CTO will guide you on this. These files will be missing in the project:
    - Android\app\google-services.json (you need to generate it yourself on the Firebase project to which you have been invited)
-   - firebase_options (import 'package:firebase_core/firebase_core.dart'; and configure `firebaseOptions`)
-   - config.dart (includes Google, Twitter, and Facebook credentials)
+   - firebase_options missing file put the bellow content
+```dart
+const firebaseOptions = FirebaseOptions(
+  apiKey: "AIzaSyAGoZ8VfG0hplz66_pNCXutlgeMpkAVhQs",
+
+
+  authDomain: "demoapp-912ed.firebaseapp.com",
+
+
+  projectId: "demoapp-912ed",
+
+
+  storageBucket: "demoapp-912ed.appspot.com",
+
+
+  messagingSenderId: "455580464649",
+
+
+  appId: "1:455580464649:web:a06de8f65706243ad6ead8"
+);
+```
+- for missing config.dart
+```dart
+const GOOGLE_CLIENT_ID =
+    'id.apps.googleusercontent.com';
+const GOOGLE_REDIRECT_URI =
+    'https://projectID.firebaseapp.com/__/auth/handler';
+
+
+const TWITTER_API_KEY = 'key not neccessary';
+const TWITTER_API_SECRET_KEY =
+    'key not neccessary';
+const TWITTER_REDIRECT_URI = 'ffire://';
+
+
+const FACEBOOK_CLIENT_ID = 'key not neccessary';
+```
 3. Run `melos bootstrap`.
 4. Update `web/index.html`.
 5. On Microsoft publishing, we use yegobox@outlook.com. Password can be shared or an account can be added instead of the core password. [Microsoft Partner Center](https://partner.microsoft.com/en-us/dashboard/apps-and-games/overview).
