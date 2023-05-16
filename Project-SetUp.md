@@ -29,20 +29,10 @@ You can also follow the recording [here](https://www.loom.com/share/f4d2cb6cc584
 ```dart
 const firebaseOptions = FirebaseOptions(
   apiKey: "AIzaSyAGoZ8VfG0hplz66_pNCXutlgeMpkAVhQs",
-
-
   authDomain: "demoapp-912ed.firebaseapp.com",
-
-
   projectId: "demoapp-912ed",
-
-
   storageBucket: "demoapp-912ed.appspot.com",
-
-
   messagingSenderId: "455580464649",
-
-
   appId: "1:455580464649:web:a06de8f65706243ad6ead8"
 );
 ```
@@ -52,14 +42,10 @@ const GOOGLE_CLIENT_ID =
     'id.apps.googleusercontent.com';
 const GOOGLE_REDIRECT_URI =
     'https://projectID.firebaseapp.com/__/auth/handler';
-
-
 const TWITTER_API_KEY = 'key not neccessary';
 const TWITTER_API_SECRET_KEY =
     'key not neccessary';
 const TWITTER_REDIRECT_URI = 'ffire://';
-
-
 const FACEBOOK_CLIENT_ID = 'key not neccessary';
 ```
 3. Run `melos bootstrap`.
