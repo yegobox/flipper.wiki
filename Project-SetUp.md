@@ -38,6 +38,8 @@ const firebaseOptions = FirebaseOptions(
 ```
 - for missing config.dart
 ```dart
+import 'package:firebase_core/firebase_core.dart';
+
 const GOOGLE_CLIENT_ID =
     'id.apps.googleusercontent.com';
 const GOOGLE_REDIRECT_URI =
