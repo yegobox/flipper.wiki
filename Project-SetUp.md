@@ -27,6 +27,8 @@ You can also follow the recording [here](https://www.loom.com/share/f4d2cb6cc584
    - Android\app\google-services.json (you need to generate it yourself on the Firebase project to which you have been invited)
    - firebase_options missing file put the bellow content
 ```dart
+import 'package:firebase_core/firebase_core.dart';
+
 const firebaseOptions = FirebaseOptions(
   apiKey: "AIzaSyAGoZ8VfG0hplz66_pNCXutlgeMpkAVhQs",
   authDomain: "demoapp-912ed.firebaseapp.com",
@@ -38,8 +40,6 @@ const firebaseOptions = FirebaseOptions(
 ```
 - for missing config.dart
 ```dart
-import 'package:firebase_core/firebase_core.dart';
-
 const GOOGLE_CLIENT_ID =
     'id.apps.googleusercontent.com';
 const GOOGLE_REDIRECT_URI =
