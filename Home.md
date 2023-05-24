@@ -17,7 +17,10 @@ This will be a super app for business and end-users
 * add page in all_routes.dart file
 * Add page in the app.dart see the image above
 * run `flutter packages pub run build_runner build --delete-conflicting-outputs` to add it to routing
-* There is a bug that will happen after running the build see in app.bottomsheets.dart do this to fix search for ../ in the file and replace it with package: do the same to other affected files as well in the same flipper_routing directory
+* There is a bug that will happen after running the build see in ```dart
+ app.bottomsheets.dart do this to fix search for ../ in the file and replace it with package: ``` 
+do the same to other affected files as well in the same flipper_routing directory
+
 ## How to Navigate to a page
 > Import the following 
 ```dart 
