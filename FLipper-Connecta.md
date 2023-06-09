@@ -1,0 +1,1 @@
+# This document details how any new connects should integrate to existing API
