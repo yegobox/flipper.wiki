@@ -30,7 +30,7 @@ class ITenant {
 # Multi-tenant login
 ### N.B
 - Very important that this only should work on desktops as on mobile it is expected to not be shared see the image bellow
-![image](https://github.com/yegobox/flipper/assets/8529700/eaea9b9f-9341-45b3-9aa8-9ad7837ab966)
+![image](https://github.com/yegobox/flipper/assets/8529700/483dd836-7ac5-4328-99d8-dcb46db217f9)
 
 [Miro flow](https://miro.com/welcomeonboard/MG0wcThDNkwwN3p4ZTlhakdrR2QyS2hBSXN4UGt1UlBiWVp4Z2w1VzFCa25GUEI1a2FoNWtHZmp2MzNiWm5iV3wzNDU4NzY0NTYxOTcwMjI2MTEzfDI=?share_link_id=139651605017)
 
