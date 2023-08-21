@@ -27,7 +27,12 @@ class ITenant {
   final permissions = IsarLinks<Permission>();
 }
 ```
+# Multi-tenant login
+### N.B
+- Very important that this only should work on desktops as on mobile it is expected to not be shared see the image bellow
+![image](https://github.com/yegobox/flipper/assets/8529700/85245122-265f-4025-a7ab-c39234820b6b)
 
+[Miro flow](https://miro.com/welcomeonboard/MG0wcThDNkwwN3p4ZTlhakdrR2QyS2hBSXN4UGt1UlBiWVp4Z2w1VzFCa25GUEI1a2FoNWtHZmp2MzNiWm5iV3wzNDU4NzY0NTYxOTcwMjI2MTEzfDI=?share_link_id=139651605017)
 
 ## User Story
-As a user, I want to add/remove users to my business branch whenever I want to. and I want to be able to see who is working vs who is not.
+As a user, I want to add/remove users to my business branch whenever possible. and I want to see who is working vs who is not.
