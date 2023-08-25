@@ -1,7 +1,7 @@
 # Purchases
 
 ***
-Flipper users need to purchase from other flipper users by sending them a purchase order in form of purchase request,
-the user in this case vendor will need to approve the request by now no payment in middle when approved, the vendor should know that the payment was completed 
+Flipper users can purchase from other users by sending a purchase request. The vendor must approve the request before payment is made. Once approved, the vendor will receive notification of payment completion. 
 
-![image](https://github.com/yegobox/flipper/assets/8529700/7696a314-4b15-4fb3-a310-2a49db17a1f6)
+![image](https://github.com/yegobox/flipper/assets/8529700/97a6afc3-9235-4db5-9dc4-43304424815c)
+
